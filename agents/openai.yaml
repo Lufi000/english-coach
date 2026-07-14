@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workplace English Coach"
+  short_description: "Correct work English as you communicate"
+  default_prompt: "Use $workplace-english-coach to coach my workplace English while I practice giving work commands and updates."
